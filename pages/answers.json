@@ -2,6 +2,7 @@
   "about": "What a person decides, before the tool is run. Limits are the W3C's: 4.5 to 1, or 3 to 1 for large words. A text not listed fails the check.",
   "plain-good": { "fine": ["White words on dark blue"] },
   "plain-bad": { "hard": ["Pale grey words on white"], "ratio": 2.32 },
+  "chinese": { "fine": ["雾桥的末班船已靠岸"], "hard": ["新雨巷的小灯刚亮起"], "ratio": 2.32 },
   "large-text": { "fine": ["Large grey words"], "hard": ["Small grey words"], "ratio": 3.54 },
   "bold-text": { "fine": ["Bold grey words"], "hard": ["Normal grey words"], "ratio": 3.54 },
   "bright-window": { "hard": ["These words cross a bright window"], "fine": ["These words stay on the wall"] },
